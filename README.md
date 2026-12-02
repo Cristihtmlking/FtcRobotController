@@ -438,7 +438,7 @@ voltage was not updated on driver station if OpMode did not send any telemetry.
 * Makes minor enhancements to Java samples
     * Javadoc comments in samples that could be rendered badly in Android Studio have been converted to standard multi-line comments
     * Consistency between samples has been improved
-    * The SensorDigitalTouch sample has been replaced with a new SensorTouch sample that uses the `TouchSensor` interface instead of `DigitalChannel`.
+    * The SensorDigitalTouch sample has been replaced with a new SensorTouch sample that uses the `TestBench` interface instead of `DigitalChannel`.
     * The ConceptCompassCalibration, SensorMRCompass, and SensorMRIRSeeker samples have been deleted, as they are not useful for modern FTC competitions.
 
 ### Bug Fixes
