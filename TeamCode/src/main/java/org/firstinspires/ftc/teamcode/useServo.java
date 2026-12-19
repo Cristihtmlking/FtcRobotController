@@ -18,6 +18,11 @@ public class useServo extends OpMode {
 
     @Override
     public void loop() {
+
+        bench.setServoPos(gamepad1.right_trigger);
+        bench.setServoRot(gamepad1.left_trigger);
+
+
     if(gamepad1.a){
         bench.setServoPos(0);
     }

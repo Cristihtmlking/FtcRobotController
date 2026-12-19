@@ -13,6 +13,8 @@ public class TestServo {
         servoPos = hwMap.get(Servo.class, "servo_pos");
         servoRot = hwMap.get(CRServo.class, "servo_pos");
         servoPos.scaleRange(0.5,1.0);
+        servoPos.setDirection(Servo.Direction.REVERSE);
+        servoRot.setDirection(CRServo.Direction.REVERSE);
     }
 
     public void setServoPos(double angle){
