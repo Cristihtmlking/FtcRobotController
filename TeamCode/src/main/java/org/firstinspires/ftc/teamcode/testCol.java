@@ -21,5 +21,6 @@ public class testCol extends OpMode {
     public void loop() {
     detectedColor=bench.detectedColor(telemetry);
     telemetry.addData("color", detectedColor);
+    
     }
 }
